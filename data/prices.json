@@ -1,5 +1,5 @@
 {
-    "checked_date": "2026-12-10",
+    "checked_date": "2026-12-17",
     "fair_price_bands": {
         "bands": [
             {
@@ -36,20 +36,20 @@
         "note": "Benchmark-relative guides computed from the current SHOPP heating-oil average and documented dispersion ranges. These are documented ranges and computed guides \u2014 never live dealer prices."
     },
     "heating_oil": {
-        "change_vs_prior_week": -0.202,
-        "change_vs_year_ago": 1.204,
-        "display_value": 5.01,
+        "change_vs_prior_week": -0.279,
+        "change_vs_year_ago": 0.998,
+        "display_value": 4.73,
         "fuel": "Residential heating oil",
-        "prior_week_value": 5.215,
+        "prior_week_value": 5.013,
         "prior_week_value_basis": "Derived: current value minus EIA's published week-ago change. EIA notes prior-week values may be revised in the next release.",
-        "published": "2026-12-09",
+        "published": "2026-12-16",
         "series_url": "https://www.eia.gov/dnav/pet/PET_PRI_WFR_DCUS_SRI_W.htm",
         "source_name": "U.S. Energy Information Administration (EIA) \u2014 Weekly Heating Oil and Propane Prices (SHOPP)",
         "source_url": "https://www.eia.gov/petroleum/heatingoilpropane/",
         "unit": "dollars per gallon",
-        "value": 5.013,
-        "week_of": "2026-12-07",
-        "year_ago_value": 3.809,
+        "value": 4.734,
+        "week_of": "2026-12-14",
+        "year_ago_value": 3.736,
         "year_ago_value_basis": "Derived: current value minus EIA's published year-ago change."
     },
     "program": {
@@ -60,32 +60,32 @@
         "survey_form": "Form EIA-877, Winter Heating Fuels Telephone Survey"
     },
     "propane": {
-        "change_vs_prior_week": 0.065,
-        "change_vs_year_ago": 0.518,
+        "change_vs_prior_week": -0.004,
+        "change_vs_year_ago": 0.484,
         "display_value": 4.09,
         "fuel": "Residential propane",
-        "prior_week_value": 4.025,
+        "prior_week_value": 4.09,
         "prior_week_value_basis": "Derived: current value minus EIA's published week-ago change. EIA notes prior-week values may be revised in the next release.",
-        "published": "2026-12-09",
+        "published": "2026-12-16",
         "series_url": "https://www.eia.gov/dnav/pet/PET_PRI_WFR_DCUS_SRI_W.htm",
         "source_name": "U.S. Energy Information Administration (EIA) \u2014 Weekly Heating Oil and Propane Prices (SHOPP)",
         "source_url": "https://www.eia.gov/petroleum/heatingoilpropane/",
         "unit": "dollars per gallon",
-        "value": 4.09,
-        "week_of": "2026-12-07",
-        "year_ago_value": 3.572,
+        "value": 4.086,
+        "week_of": "2026-12-14",
+        "year_ago_value": 3.602,
         "year_ago_value_basis": "Derived: current value minus EIA's published year-ago change."
     },
     "site": "RI Oil Check",
     "wholesale_heating_oil": {
-        "change_vs_prior_week": -0.235,
-        "change_vs_year_ago": 1.139,
+        "change_vs_prior_week": -0.278,
+        "change_vs_year_ago": 1.049,
         "fuel": "Wholesale heating oil (Rhode Island) \u2014 context only, never a retail price",
-        "published": "2026-12-09",
+        "published": "2026-12-16",
         "source_name": "U.S. Energy Information Administration (EIA) \u2014 Weekly Heating Oil and Propane Prices (SHOPP)",
         "source_url": "https://www.eia.gov/petroleum/heatingoilpropane/",
         "unit": "dollars per gallon",
-        "value": 3.631,
-        "week_of": "2026-12-07"
+        "value": 3.353,
+        "week_of": "2026-12-14"
     }
 }
